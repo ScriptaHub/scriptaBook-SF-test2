@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 4,
+  "bookCount": 5,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -25,6 +25,12 @@
       "id": "bk-d6eaef63e21e4c47",
       "path": "books/a-humorous-take-on-mary-shelleys-frankenstein/book.json",
       "sha256": "f9a6871d5428c40414e81bfe5ba72eae0c354d5433abb93308aacea5c4d5f6fb"
+    },
+    {
+      "title": "ULTIMUL COD AL UNIVERSULUI",
+      "id": "bk-91499a8e4e21425e91a05dfdf915d94f",
+      "path": "books/ultimul-cod-al-universului/book.json",
+      "sha256": "bd4a0dd523a53b647966e7918b3b8522156baef49fb8f492ea90077d5fbf431b"
     }
   ]
 }

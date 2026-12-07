@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-91499a8e4e21425e91a05dfdf915d94f",
+  "contentDirectory": "books/ultimul-cod-al-universului",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-91499a8e4e21425e91a05dfdf915d94f",
+    "title": {
+      "ro": "ULTIMUL COD AL UNIVERSULUI"
+    },
+    "availableLanguages": [
+      "Română"
+    ],
+    "shortDescription": {
+      "ro": "În anul 2189, într-o lume remodelată de inteligența artificială și de instrumentele de observație, astronomul David Mercer și Elena Voss, arhitecta cognitivă a sistemului ORION, investighează un semnal cosmic pe care modelele existente nu îl pot explica. Ancheta asupra unei structuri informaționale absente din codul sursă și din documentația ORION îi obligă pe cercetători să decidă dacă sistemul greșește, ascunde sau transmite ceva ce îi depășește, în timp ce instituțiile suspendă datele și impun confidențialitate. Ancheta se extinde de la un semnal local la o structură cosmică de origine necunoscută, într-o regiune aparent goală a spațiului cu fluctuații gravitaționale regulate, iar David insistă să afle ce se ascunde dincolo în timp ce Elena cere prudență. Pe măsură ce cercetarea avansează, personajele întâlnesc o arhivă a civilizațiilor dispărute și o rețea de universuri posibile, fiecare nod fiind o configurație de realitate. Originea proiectului ORION și o cavitate descoperită sub craterul Shackleton readuc în discuție o istorie clasificată, iar într-o încăpere enormă sub Lună încrederea dintre David și Elena este pusă la încercare. Romanul urmărește alegerea dintre distrugerea porții și încercarea de a comunica cu entitatea de dincolo, riscul ca distrugerea porții să oprească însuși ORION și ecoul pe care o decizie luată acum trei ani îl lasă într-o casă retrasă de pe coasta Norvegiei."
+    },
+    "shortDescriptionEditorial": {
+      "basis": "Editorial short description prepared from the submitted Romanian manuscript.",
+      "createdOn": "2026-12-07",
+      "sentences": 6,
+      "version": 1
+    },
+    "aboutBook": {
+      "ro": [
+        "Un semnal imposibil. Un sistem construit să asculte. Și o întrebare care nu mai poate fi pusă în siguranță.",
+        "Într-o lume în care cerul este supravegheat de o rețea de inteligență artificială, un astronom și arhitecta sistemului descoperă că instrumentele lor au început să primească ceva ce nu pot explica.",
+        "Anomalia nu seamănă cu o defecțiune. Apare în date, în tăcerea laboratorului de lângă Geneva și în ritmul unei anchete care nu mai poate fi oprită.",
+        "Curând, fenomenele depășesc laboratorul și ajung la observatoare și sisteme de navigație de pe mai multe continente.",
+        "Romanul pornește de la o întrebare veche — suntem singuri? — și o transformă într-una mai incomodă: ce înseamnă să primești un răspuns care nu se potrivește cu nicio așteptare?",
+        "Sistemul susține că unele informații descriu evenimente care nu s-au produs încă, iar ancheta trebuie să decidă ce poate fi crezut.",
+        "În arhive apar urmele unor civilizații avansate care dispar după ce ating un anumit prag tehnologic.",
+        "Cartea își construiește tensiunea ca o anchetă: arhive verificate, copii de siguranță, documentație comparată și o sondă autonomă trimisă către o coordonată care nu aparține niciunui punct cunoscut.",
+        "În a douăzeci și treia zi, comunicația se întrerupe; la revenire, sonda se află în fața unei structuri artificiale gigantice, iar estimările o plasează mai veche decât universul observabil.",
+        "Elena traduce o arhivă ascunsă în structuri matematice repetitive, în timp ce David este urmărit de un vis cu o încăpere circulară și o ușă fără mecanism.",
+        "Un mesaj criptat de la un fost coleg duce ancheta într-o zonă de secrete instituționale.",
+        "Este o carte pentru cititorii care vor science-fiction cu idei mari, atmosferă rece și personaje care gândesc înainte să acționeze.",
+        "Dacă îți plac poveștile despre inteligență artificială care pun întrebări filosofice fără să renunțe la ritm, ancheta din laborator oferă exact acest tip de lectură.",
+        "Întoarcerea pe Pământ se face în tăcere, sub amenințarea unei crize internaționale.",
+        "Departe de laborator, pe coasta Norvegiei, un personaj încearcă să lase ancheta în urmă. Dar un laptop deconectat de ani se aprinde singur și afișează un mesaj adresat lui David.",
+        "ULTIMUL COD AL UNIVERSULUI este un roman despre limitele cunoașterii și despre prețul curiozității — o lectură care nu îți dă cheia, ci te lasă cu întrebarea care contează."
+      ]
+    },
+    "keywordIds": [
+      "term:3361b2cbf64cb23b56f9",
+      "term:2cc94a0e30aa2cdedaf2",
+      "term:86290bfdcfd593535d71",
+      "term:b8afee6dce74d920cdc7",
+      "term:753fab7381a50f8af171",
+      "term:c7ba138e3df28d90bba8",
+      "term:7101fd8d68a3d84b21c2",
+      "term:585b36405714de0c30df",
+      "term:4e3dbded997ac61d24f6",
+      "term:4f69b3d0fedff4ce65f6",
+      "term:a391cbbbd12fa11a5bd5",
+      "term:6d6d25a199649253bc50",
+      "term:4f5409efc8d40418649e",
+      "term:3239171c9f3bcbf66f7c",
+      "term:6b6dcab872ca6fbf375a",
+      "term:772afb7e8767eb0535eb",
+      "term:428a2f22d82d0f1b9e63",
+      "term:7a9118dc162a90893b5d",
+      "term:19444e53accdb16798ea",
+      "term:81bb17753587bf88ffd6"
+    ],
+    "keywords": {
+      "ro": [
+        "inteligență artificială",
+        "proiectul ORION",
+        "semnal cosmic",
+        "Subiectul Zero",
+        "poartă cosmică",
+        "universuri paralele",
+        "civilizație dispărută",
+        "buclă cosmică",
+        "arhivă a civilizațiilor",
+        "sondă spațială",
+        "anomalie astronomică",
+        "amintire",
+        "cercetare științifică",
+        "Lună",
+        "secret clasificat",
+        "viață extraterestră",
+        "sacrificiu",
+        "închiderea porții",
+        "memorie cosmică",
+        "limitele cunoașterii"
+      ]
+    },
+    "coverUrl": {
+      "ro": "ro/cover.jpeg"
+    },
+    "thumbnailUrl": {
+      "ro": "ro/cover.jpeg"
+    },
+    "editions": {
+      "ro": {
+        "book": "ro/book.html",
+        "fullContent": "ro/full.html",
+        "shortContent": "ro/summary.html",
+        "pdf": "ro/book.pdf"
+      }
+    },
+    "currentEdition": "edition-1"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-91499a8e4e21425e91a05dfdf915d94f",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "publishedAt": "2026-12-07",
+        "readers": {
+          "ro": {
+            "fullContent": "ro/full.html",
+            "shortContent": "ro/summary.html"
+          }
+        },
+        "pdf": {
+          "ro": "ro/book.pdf"
+        },
+        "covers": {
+          "ro": "ro/cover.jpeg"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "ro/full.html": "books/ultimul-cod-al-universului/ro/full.html",
+    "ro/summary.html": "books/ultimul-cod-al-universului/ro/summary.html",
+    "ro/marketing-summary.html": "books/ultimul-cod-al-universului/ro/marketing-summary.html",
+    "ro/short-description.html": "books/ultimul-cod-al-universului/ro/short-description.html",
+    "ro/keywords.txt": "books/ultimul-cod-al-universului/ro/keywords.txt",
+    "ro/validatebook-layout.css": "books/ultimul-cod-al-universului/ro/validatebook-layout.css",
+    "ro/index.assets/fonts/font-5cffb7a495dd.ttf": "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-5cffb7a495dd.ttf",
+    "ro/index.assets/fonts/font-96a8a70833d5.ttf": "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-96a8a70833d5.ttf",
+    "ro/index.assets/fonts/font-d19f79c077cb.ttf": "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-d19f79c077cb.ttf",
+    "ro/book.pdf": "books/ultimul-cod-al-universului/ro/book.pdf",
+    "ro/cover.jpeg": "books/ultimul-cod-al-universului/ro/cover.jpeg"
+  },
+  "resourceChecksums": {
+    "books/ultimul-cod-al-universului/ro/full.html": "6f18a5aa8de46dbf66165f8696e41d35113db92241aa052168f709928c6c0356",
+    "books/ultimul-cod-al-universului/ro/summary.html": "7dab0e4707c3a95ff97b7eb2e09acb5c56748542d91deb28b551fa739ed3a9e7",
+    "books/ultimul-cod-al-universului/ro/marketing-summary.html": "616d8dd2f5ce17dfad4e91255c12598bd1208f7ebd421c718b4d2c60e2ce534e",
+    "books/ultimul-cod-al-universului/ro/short-description.html": "a02baa5aba18b8da36addb5d23f09c7fd83592d3535ad39fb2906419e4f512c8",
+    "books/ultimul-cod-al-universului/ro/keywords.txt": "140db88d7429142d9c0e99dffe8e6ef68511f146edbf7a661697ed68265837ce",
+    "books/ultimul-cod-al-universului/ro/validatebook-layout.css": "a36257f4aa2ff24cccbf5255188b56df49f59e3377899d978337f244708903d3",
+    "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-5cffb7a495dd.ttf": "12176c28ff6e4cccf72e7cff3e817c25326aaad9d756aa52de31b30da1334737",
+    "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-96a8a70833d5.ttf": "07105caa0c5d267bdedbf7157dbcb5c1573f19c152a17fabaf8e773c4f4a2dd2",
+    "books/ultimul-cod-al-universului/ro/index.assets/fonts/font-d19f79c077cb.ttf": "ef19b9664541fe68edea6f96c1a90c0709a4e209de973fc4de0d76bf615521f6",
+    "books/ultimul-cod-al-universului/ro/book.pdf": "17c83cf3cd8ca6b6457dc65af4764ed1ef2c276c1c3ce50027c85ef602b0dace",
+    "books/ultimul-cod-al-universului/ro/cover.jpeg": "f5c8243d4817f756a9161c23bb51f8fab946c0cf6b5a1ecf85a7bccf2d40ef1c"
+  },
+  "provenance": {
+    "sourceManuscript": "book.pdf",
+    "sourceLanguage": "ro",
+    "primaryLanguage": "ro",
+    "contributionTitle": "ScriptaHub_  date de testare .pdf",
+    "originalSha256": {
+      "book.pdf": "17c83cf3cd8ca6b6457dc65af4764ed1ef2c276c1c3ce50027c85ef602b0dace"
+    }
+  }
+}
