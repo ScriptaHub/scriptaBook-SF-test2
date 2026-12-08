@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 5,
+  "bookCount": 6,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -31,6 +31,12 @@
       "id": "bk-91499a8e4e21425e91a05dfdf915d94f",
       "path": "books/ultimul-cod-al-universului/book.json",
       "sha256": "bd4a0dd523a53b647966e7918b3b8522156baef49fb8f492ea90077d5fbf431b"
+    },
+    {
+      "title": "THE GODS OF TOMORROW",
+      "id": "bk-354bc035c443407183e2bcdf67b3ed4a",
+      "path": "books/the-gods-of-tomorrow/book.json",
+      "sha256": "a3fa587d2d38d095d41a8a5de1bc0bf2b6978d9ecfc6f9d51f076d0cc81bd1e4"
     }
   ]
 }

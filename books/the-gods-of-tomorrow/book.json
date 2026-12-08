@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-354bc035c443407183e2bcdf67b3ed4a",
+  "contentDirectory": "books/the-gods-of-tomorrow",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-354bc035c443407183e2bcdf67b3ed4a",
+    "title": {
+      "en": "THE GODS OF TOMORROW"
+    },
+    "category": "Fiction",
+    "genre": "Science fiction",
+    "sourceAliases": [
+      "THE GODS OF TOMORROW"
+    ],
+    "availableLanguages": [
+      "English"
+    ],
+    "shortDescriptionEditorial": {
+      "basis": "Accepted English short description prepared from the uploaded manuscript.",
+      "createdOn": "2026-12-08",
+      "sentences": 5,
+      "version": 1
+    },
+    "keywordIds": [
+      "term:cc62544f6d6988d3aad3",
+      "term:08e53171e8717a376853",
+      "term:817d8f0571f06451ec0a",
+      "term:7de09705eacccca44fd3",
+      "term:32d09e4be73420bff2ad",
+      "term:90513762ff5c82247df7",
+      "term:4b4ddf180fbe77b1555f",
+      "term:d17bd922ea9dd14143a1",
+      "term:968bfe9f0c944f2778e6",
+      "term:803b3eb2b6af02715195",
+      "term:349471b6effc5f23fe99",
+      "term:f67c076c2ed8e5227954",
+      "term:003a7a99f8dc0add83b8",
+      "term:993329330f2fd4b2a2f8",
+      "term:84335eecff94933f186b",
+      "term:1e3e227374c4e3ee63f3",
+      "term:e6cce48610a9f5533363",
+      "term:89a78a1d310186be70c8",
+      "term:eb05dc2e415b5ffb1950",
+      "term:f933b6f43d2b4b403227"
+    ],
+    "keywords": {
+      "en": [
+        "cosmic signal",
+        "ETERN",
+        "the Architect",
+        "humanity as experiment",
+        "free will",
+        "human clones",
+        "eternal love",
+        "sacrifice",
+        "universe reset",
+        "artificial intelligence",
+        "cosmic creators",
+        "memory erasure",
+        "consciousness",
+        "cosmic observation",
+        "extraterrestrial intelligence",
+        "time manipulation",
+        "extinction risk",
+        "lunar artifact",
+        "interstellar exploration",
+        "cosmic loneliness"
+      ]
+    },
+    "editions": {
+      "en": {
+        "book": "en/book.html",
+        "fullContent": "en/full_content.html",
+        "shortContent": "en/comprehensive-summary.html",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "shortDescription": {
+      "en": "Set on a near-future Earth in 2189, the novel opens when an untraceable signal arrives at once in every human language. Its scope moves through astrophysics, archives and institutional secrecy as researchers ask whether the message is a warning or a trap built around one man. Memory, consciousness and the possibility that humanity is itself an experiment become the novel's central speculative questions. A voyage into lunar orbit leads through spaces that should not exist and toward the question of what the ship wants to show its passenger about the beginning. Throughout, the narrative weighs an imposed order against human self-determination and asks who created the creators."
+    },
+    "aboutBook": {
+      "en": [
+        "In 2189, every clock on Earth stops for seventeen seconds. When the screens return, a message waits in every human language, and an astrophysicist who insists we are alone is proved wrong.",
+        "The silence lasts seventeen seconds. Satellites go dark, navigation freezes, and the artificial intelligences running the world's cities stop answering. Then every screen displays the same sentence: stop searching for the origin of life, because something has already found us.",
+        "Hours later, a military flight carries Elias Vorn toward an object in lunar orbit that no radar can explain.",
+        "Observatories trace a repeating signal to Orion. It is impossibly old and impossible to source, and it ends with a warning: do not let Earth answer. The black structure near the Moon is just as silent. It has no engines, no windows, and it reflects nothing.",
+        "This is first contact told through laboratories, archives and military corridors. Elias trusts instruments more than people; Commander Mara Ionescu tells him only what she must. Their investigation widens from a decoded signal to a structure that should not exist.",
+        "For readers who like science fiction cold and precise: slow reveals, institutional secrecy, and a cosmos older than every human answer.",
+        "The warning is clear about one thing only: Earth must not answer. Everything else — who sent the signal, what waits beyond the Moon, and why it arrived now — remains open.",
+        "Somewhere past the Moon, something has been waiting a very long time. The only question left is whether humanity will answer."
+      ]
+    },
+    "coverUrl": {
+      "en": "assets/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "assets/cover.svg"
+    },
+    "currentEdition": "edition-1"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-354bc035c443407183e2bcdf67b3ed4a",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "publishedAt": "2026-12-08",
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/comprehensive-summary.html"
+          }
+        },
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "assets/cover.svg"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "en/marketing-summary.html": "books/the-gods-of-tomorrow/en/marketing-summary.html",
+    "en/short-description.html": "books/the-gods-of-tomorrow/en/short-description.html",
+    "en/keywords.txt": "books/the-gods-of-tomorrow/en/keywords.txt",
+    "en/validatebook-layout.css": "books/the-gods-of-tomorrow/en/validatebook-layout.css",
+    "en/index.assets/fonts/font-1bece858f25b.ttf": "books/the-gods-of-tomorrow/en/index.assets/fonts/font-1bece858f25b.ttf",
+    "en/index.assets/fonts/font-474dd16c4abb.ttf": "books/the-gods-of-tomorrow/en/index.assets/fonts/font-474dd16c4abb.ttf",
+    "en/index.assets/fonts/font-f12d2a15dd88.ttf": "books/the-gods-of-tomorrow/en/index.assets/fonts/font-f12d2a15dd88.ttf",
+    "en/full_content.html": "books/the-gods-of-tomorrow/en/full_content.html",
+    "en/comprehensive-summary.html": "books/the-gods-of-tomorrow/en/comprehensive-summary.html",
+    "en/book.pdf": "books/the-gods-of-tomorrow/en/book.pdf",
+    "assets/cover.svg": "books/the-gods-of-tomorrow/assets/cover.svg"
+  },
+  "resourceChecksums": {
+    "books/the-gods-of-tomorrow/en/marketing-summary.html": "5b6b774016579ea24d2e6f04123241d4b609497a251b687a599ac16fa6a38dc7",
+    "books/the-gods-of-tomorrow/en/short-description.html": "41838a6e2189c45b9dcec493faf07b6c56c1adfe5239d1c5cd7fe213fc18e46f",
+    "books/the-gods-of-tomorrow/en/keywords.txt": "9ee4db9e837c52e23bcc33fa893f44cc9d31ad00c979ae74e14a24bfa3838424",
+    "books/the-gods-of-tomorrow/en/validatebook-layout.css": "62c0bd65f6d883acbeaa5f130f7e1c2416cbab3244d1c68b677689fb1766a165",
+    "books/the-gods-of-tomorrow/en/index.assets/fonts/font-1bece858f25b.ttf": "a230898b7511150591f726b7756f49a3e216b41ec74ce9cc4e7a36fbb25b74f8",
+    "books/the-gods-of-tomorrow/en/index.assets/fonts/font-474dd16c4abb.ttf": "1aca4b91481891420c7af7641b9a45ae8068595d3dbea282d4e282dfebbadf48",
+    "books/the-gods-of-tomorrow/en/index.assets/fonts/font-f12d2a15dd88.ttf": "11362c356da0508d4d0cbe814f639b7c5167b277fe270f94e673be3760cb7e56",
+    "books/the-gods-of-tomorrow/en/full_content.html": "d3c6aeb698e5db894fe9fbb86e14c3b9775a3004ae8ea1c6bd89bb477543ff68",
+    "books/the-gods-of-tomorrow/en/comprehensive-summary.html": "3ac5ed2b317483307c472506a358775eec831527fcd509ae89dd5facc6bbe0f9",
+    "books/the-gods-of-tomorrow/en/book.pdf": "ceb0531febdea813f113a133dac7d3b514ef044e1cd4c907d3037c7918a498d6",
+    "books/the-gods-of-tomorrow/assets/cover.svg": "d118559c4bd07da3149889dfd1a75d0d4833857cdbd45ee73648780ec6576ba7"
+  },
+  "provenance": {
+    "sourceKind": "manuscript",
+    "sourceLanguage": "en",
+    "primaryLanguage": "en",
+    "contributionTitle": "THE GODS OF TOMORROW",
+    "sourceHashes": [
+      {
+        "path": "tasks/de841153-10b4-41d1-b82b-955370f93b42-2/sources/manuscripts/0/manuscript.pdf",
+        "sha256": "ceb0531febdea813f113a133dac7d3b514ef044e1cd4c907d3037c7918a498d6"
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800" role="img" aria-label="Cover of The Gods of Tomorrow: a lone astronaut in a dark spacesuit stands on a ridge, seen from behind, facing a gigantic ring-shaped cosmic structure above a vast planet, with a glowing signal crossing the star field.">
+  <defs>
+    <radialGradient id="space" cx="50%" cy="30%" r="85%">
+      <stop offset="0%" stop-color="#101d3d"/>
+      <stop offset="45%" stop-color="#080f22"/>
+      <stop offset="100%" stop-color="#03050c"/>
+    </radialGradient>
+    <radialGradient id="nebula" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2f7fd0" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#1d4f96" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1d4f96" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a8dcff" stop-opacity="0.55"/>
+      <stop offset="42%" stop-color="#4f9bdb" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4f9bdb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="34%" cy="28%" r="82%">
+      <stop offset="0%" stop-color="#2b6fa8"/>
+      <stop offset="45%" stop-color="#123a5e"/>
+      <stop offset="100%" stop-color="#050b16"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8e6f7"/>
+      <stop offset="35%" stop-color="#5f8fb4"/>
+      <stop offset="70%" stop-color="#26374d"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="inner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060a14"/>
+      <stop offset="55%" stop-color="#0a1a2e"/>
+      <stop offset="100%" stop-color="#02040a"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1220"/>
+      <stop offset="100%" stop-color="#020409"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16222f"/>
+      <stop offset="55%" stop-color="#0c141f"/>
+      <stop offset="100%" stop-color="#070c14"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff3d6" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#ffe2ad" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffd9a0" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="1800" fill="url(#space)"/>
+
+  <ellipse cx="250" cy="640" rx="380" ry="230" fill="url(#nebula)"/>
+  <ellipse cx="940" cy="430" rx="320" ry="180" fill="url(#nebula)" opacity="0.85"/>
+  <ellipse cx="880" cy="980" rx="260" ry="120" fill="url(#nebula)" opacity="0.5"/>
+
+  <g fill="#dce9ff">
+    <circle cx="80" cy="120" r="2.2"/><circle cx="180" cy="220" r="1.5"/><circle cx="300" cy="90" r="2.0"/>
+    <circle cx="420" cy="170" r="1.4"/><circle cx="540" cy="70" r="2.5"/><circle cx="660" cy="150" r="1.6"/>
+    <circle cx="780" cy="90" r="2.1"/><circle cx="920" cy="180" r="1.4"/><circle cx="1060" cy="110" r="2.3"/>
+    <circle cx="1140" cy="250" r="1.5"/><circle cx="120" cy="420" r="1.7"/><circle cx="260" cy="330" r="2.0"/>
+    <circle cx="60" cy="560" r="1.4"/><circle cx="150" cy="700" r="1.9"/><circle cx="330" cy="520" r="1.5"/>
+    <circle cx="400" cy="760" r="2.0"/><circle cx="500" cy="620" r="1.3"/><circle cx="700" cy="560" r="1.8"/>
+    <circle cx="810" cy="660" r="1.4"/><circle cx="1000" cy="560" r="2.1"/><circle cx="1110" cy="700" r="1.5"/>
+    <circle cx="1060" cy="880" r="1.9"/><circle cx="180" cy="900" r="1.6"/><circle cx="300" cy="1010" r="1.4"/>
+    <circle cx="460" cy="930" r="1.9"/><circle cx="620" cy="1000" r="1.5"/><circle cx="760" cy="920" r="1.7"/>
+    <circle cx="900" cy="1060" r="1.4"/><circle cx="100" cy="1120" r="1.8"/><circle cx="240" cy="1240" r="1.5"/>
+    <circle cx="420" cy="1180" r="1.6"/><circle cx="1120" cy="1160" r="1.7"/><circle cx="1140" cy="1380" r="1.4"/>
+  </g>
+
+  <ellipse cx="850" cy="330" rx="190" ry="58" fill="url(#halo)" transform="rotate(-22 850 330)"/>
+  <ellipse cx="200" cy="1030" rx="150" ry="40" fill="url(#halo)" opacity="0.6" transform="rotate(14 200 1030)"/>
+
+  <circle cx="1010" cy="1330" r="580" fill="url(#planet)"/>
+  <circle cx="1010" cy="1330" r="580" fill="none" stroke="#3d7fae" stroke-width="6" opacity="0.45"/>
+
+  <g transform="translate(0 100)">
+    <circle cx="600" cy="560" r="360" fill="url(#halo)"/>
+    <g>
+      <circle cx="600" cy="560" r="238" fill="none" stroke="url(#ring)" stroke-width="34" opacity="0.95"/>
+      <circle cx="600" cy="560" r="196" fill="none" stroke="#0d1726" stroke-width="14" opacity="0.9"/>
+      <circle cx="600" cy="560" r="238" fill="none" stroke="#d6ecff" stroke-width="2" opacity="0.7"/>
+      <circle cx="600" cy="560" r="196" fill="none" stroke="#8fc3e8" stroke-width="2" opacity="0.5"/>
+      <ellipse cx="600" cy="560" rx="250" ry="86" fill="none" stroke="url(#ring)" stroke-width="12" opacity="0.8" transform="rotate(-18 600 560)"/>
+      <ellipse cx="600" cy="560" rx="250" ry="86" fill="none" stroke="#e8f6ff" stroke-width="1.5" opacity="0.55" transform="rotate(-18 600 560)"/>
+      <circle cx="600" cy="560" r="150" fill="url(#inner)"/>
+      <circle cx="600" cy="560" r="150" fill="none" stroke="#9fd0ff" stroke-width="2" opacity="0.55"/>
+      <g stroke="#7fb4d8" stroke-width="3" opacity="0.45">
+        <path d="M600 322 L600 410"/><path d="M600 710 L600 798"/>
+        <path d="M362 560 L450 560"/><path d="M750 560 L838 560"/>
+      </g>
+      <circle cx="600" cy="560" r="44" fill="#dff1ff" opacity="0.18"/>
+      <circle cx="600" cy="560" r="22" fill="#f2f9ff" opacity="0.5"/>
+    </g>
+  </g>
+
+  <path d="M600 740 C628 850 570 960 600 1030 C618 1072 606 1096 600 1112" fill="none" stroke="url(#signal)" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#ffedc9">
+    <circle cx="616" cy="838" r="5" opacity="0.9"/><circle cx="592" cy="926" r="4" opacity="0.8"/>
+    <circle cx="598" cy="1006" r="5" opacity="0.85"/><circle cx="614" cy="1078" r="4" opacity="0.8"/>
+  </g>
+
+  <path d="M0 1560 C180 1520 320 1486 470 1470 C650 1450 800 1452 980 1478 C1080 1492 1150 1512 1200 1530 L1200 1800 L0 1800 Z" fill="url(#ridge)"/>
+  <path d="M0 1600 C200 1568 360 1542 520 1530 C700 1516 860 1520 1030 1544 C1110 1556 1170 1572 1200 1586" fill="none" stroke="#2b4a68" stroke-width="3" opacity="0.55"/>
+
+  <g>
+    <ellipse cx="604" cy="1556" rx="140" ry="18" fill="#000000" opacity="0.55"/>
+
+    <path d="M548 1412 L532 1538 C530 1550 538 1558 550 1558 L586 1556 L594 1424 Z" fill="#0a111b"/>
+    <path d="M652 1412 L668 1538 C670 1550 662 1558 650 1558 L614 1556 L606 1424 Z" fill="#090f18"/>
+    <path d="M536 1544 L584 1540 L588 1564 L534 1566 Z" fill="#141f2d"/>
+    <path d="M664 1544 L616 1540 L612 1564 L666 1566 Z" fill="#121c29"/>
+
+    <path d="M512 1244 C512 1206 542 1184 600 1184 C658 1184 688 1206 688 1244 L676 1404 C652 1424 548 1424 524 1404 Z" fill="url(#suit)"/>
+    <path d="M524 1246 C524 1214 552 1196 600 1196 C648 1196 676 1214 676 1246" fill="none" stroke="#43698c" stroke-width="3" opacity="0.75"/>
+
+    <path d="M516 1240 C500 1252 496 1284 508 1310 C518 1332 536 1342 552 1336 L556 1290 L540 1252 Z" fill="#0d1622"/>
+    <path d="M684 1240 C700 1252 704 1284 692 1310 C682 1332 664 1342 648 1336 L644 1290 L660 1252 Z" fill="#0d1622"/>
+    <path d="M510 1250 C498 1264 498 1290 508 1310" fill="none" stroke="#4f7ba1" stroke-width="3" opacity="0.7"/>
+    <path d="M690 1250 C702 1264 702 1290 692 1310" fill="none" stroke="#33546f" stroke-width="3" opacity="0.65"/>
+
+    <rect x="548" y="1232" width="104" height="150" rx="18" fill="#0b1320"/>
+    <rect x="562" y="1252" width="76" height="66" rx="8" fill="#1b2b3f"/>
+    <rect x="572" y="1336" width="56" height="26" rx="6" fill="#16222f"/>
+    <path d="M566 1262 L566 1310" stroke="#3a5b7a" stroke-width="4" opacity="0.7"/>
+    <path d="M634 1262 L634 1310" stroke="#3a5b7a" stroke-width="4" opacity="0.5"/>
+
+    <circle cx="600" cy="1174" r="54" fill="#0f1822"/>
+    <circle cx="600" cy="1174" r="54" fill="none" stroke="#3d5f80" stroke-width="4"/>
+    <path d="M556 1160 C562 1136 580 1122 600 1120 C620 1122 638 1136 644 1160" fill="none" stroke="#7fb4d8" stroke-width="3" opacity="0.8"/>
+    <path d="M600 1120 L600 1106" stroke="#8fc3e8" stroke-width="4" opacity="0.8"/>
+
+    <path d="M560 1400 C548 1424 546 1470 550 1512" fill="none" stroke="#2b4a68" stroke-width="4" opacity="0.6"/>
+    <path d="M640 1400 C652 1424 654 1470 650 1512" fill="none" stroke="#223c56" stroke-width="4" opacity="0.5"/>
+  </g>
+
+  <text x="600" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="5" fill="#eef6ff">THE GODS</text>
+  <text x="600" y="322" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="100" letter-spacing="5" fill="#eef6ff">OF TOMORROW</text>
+</svg>
