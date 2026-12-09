@@ -71,9 +71,9 @@
     "editions": {
       "en": {
         "book": "en/book.html",
-        "fullContent": "en/full_content.html",
+        "fullContent": "editions/edition-2/en/full_content.html",
         "shortContent": "en/comprehensive-summary.html",
-        "pdf": "en/book.pdf"
+        "pdf": "editions/edition-2/en/book.pdf"
       }
     },
     "shortDescription": {
@@ -97,12 +97,12 @@
     "thumbnailUrl": {
       "en": "assets/cover.svg"
     },
-    "currentEdition": "edition-1"
+    "currentEdition": "edition-2"
   },
   "history": {
     "schemaVersion": 1,
     "bookId": "bk-354bc035c443407183e2bcdf67b3ed4a",
-    "currentEdition": "edition-1",
+    "currentEdition": "edition-2",
     "editions": [
       {
         "id": "edition-1",
@@ -116,6 +116,27 @@
         },
         "pdf": {
           "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "assets/cover.svg"
+        },
+        "contributors": []
+      },
+      {
+        "id": "edition-2",
+        "number": 2,
+        "publishedAt": "2026-12-09",
+        "changes": {
+          "en": "Rebuilt the English novel into four parts with sixteen chapters and an epilogue. The revision spreads the reveal of Elias's origin across the book, gives Mara a fuller psychological arc and an active role in the central conflict, deepens the ETERN and Creator mythology without premature explanation, and reworks dialogue, scene construction and the philosophical conflict. The ending was expanded. The published cover is unchanged."
+        },
+        "readers": {
+          "en": {
+            "fullContent": "editions/edition-2/en/full_content.html",
+            "shortContent": "en/comprehensive-summary.html"
+          }
+        },
+        "pdf": {
+          "en": "editions/edition-2/en/book.pdf"
         },
         "covers": {
           "en": "assets/cover.svg"
@@ -135,7 +156,13 @@
     "en/full_content.html": "books/the-gods-of-tomorrow/en/full_content.html",
     "en/comprehensive-summary.html": "books/the-gods-of-tomorrow/en/comprehensive-summary.html",
     "en/book.pdf": "books/the-gods-of-tomorrow/en/book.pdf",
-    "assets/cover.svg": "books/the-gods-of-tomorrow/assets/cover.svg"
+    "assets/cover.svg": "books/the-gods-of-tomorrow/assets/cover.svg",
+    "editions/edition-2/en/full_content.html": "books/the-gods-of-tomorrow/editions/edition-2/en/full_content.html",
+    "editions/edition-2/en/validatebook-layout.css": "books/the-gods-of-tomorrow/editions/edition-2/en/validatebook-layout.css",
+    "editions/edition-2/en/book.pdf": "books/the-gods-of-tomorrow/editions/edition-2/en/book.pdf",
+    "editions/edition-2/en/index.assets/fonts/font-1bece858f25b.ttf": "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-1bece858f25b.ttf",
+    "editions/edition-2/en/index.assets/fonts/font-474dd16c4abb.ttf": "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-474dd16c4abb.ttf",
+    "editions/edition-2/en/index.assets/fonts/font-f12d2a15dd88.ttf": "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-f12d2a15dd88.ttf"
   },
   "resourceChecksums": {
     "books/the-gods-of-tomorrow/en/marketing-summary.html": "5b6b774016579ea24d2e6f04123241d4b609497a251b687a599ac16fa6a38dc7",
@@ -148,7 +175,13 @@
     "books/the-gods-of-tomorrow/en/full_content.html": "d3c6aeb698e5db894fe9fbb86e14c3b9775a3004ae8ea1c6bd89bb477543ff68",
     "books/the-gods-of-tomorrow/en/comprehensive-summary.html": "3ac5ed2b317483307c472506a358775eec831527fcd509ae89dd5facc6bbe0f9",
     "books/the-gods-of-tomorrow/en/book.pdf": "ceb0531febdea813f113a133dac7d3b514ef044e1cd4c907d3037c7918a498d6",
-    "books/the-gods-of-tomorrow/assets/cover.svg": "d118559c4bd07da3149889dfd1a75d0d4833857cdbd45ee73648780ec6576ba7"
+    "books/the-gods-of-tomorrow/assets/cover.svg": "d118559c4bd07da3149889dfd1a75d0d4833857cdbd45ee73648780ec6576ba7",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/full_content.html": "597216cbc13872004cfe8d8e1ea3ce1f7a6c713afc64dda18b5bfb17ce3ffa38",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/validatebook-layout.css": "7890f23e6b942cf5e4d0fcfb896c18b08313f359db20abdced9c84225ae4295b",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-1bece858f25b.ttf": "a230898b7511150591f726b7756f49a3e216b41ec74ce9cc4e7a36fbb25b74f8",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-474dd16c4abb.ttf": "1aca4b91481891420c7af7641b9a45ae8068595d3dbea282d4e282dfebbadf48",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/index.assets/fonts/font-f12d2a15dd88.ttf": "11362c356da0508d4d0cbe814f639b7c5167b277fe270f94e673be3760cb7e56",
+    "books/the-gods-of-tomorrow/editions/edition-2/en/book.pdf": "0ebd68f501cd768c54ff6abf2c367c60dc44bf1bf444ed96c1451984111cca84"
   },
   "provenance": {
     "sourceKind": "manuscript",
