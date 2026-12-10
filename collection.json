@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 6,
+  "bookCount": 7,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -37,6 +37,12 @@
       "id": "bk-354bc035c443407183e2bcdf67b3ed4a",
       "path": "books/the-gods-of-tomorrow/book.json",
       "sha256": "3869796587760bd1422ed67de284d034c2b5be0140b5f3287a0ff6b2cb987a32"
+    },
+    {
+      "title": "Fork - THE LOST ISLAND",
+      "id": "bk-e99ea3a343a444539f032e53556f68ed",
+      "path": "books/fork-the-lost-island/book.json",
+      "sha256": "9e098ad0e31e2ef390005be1049ef9a7e7209c70e3abcf5fe30602588f7c9456"
     }
   ]
 }

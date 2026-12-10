@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-e99ea3a343a444539f032e53556f68ed",
+  "contentDirectory": "books/fork-the-lost-island",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-e99ea3a343a444539f032e53556f68ed",
+    "sourceId": "Fork_THE_LOST_ISLAND",
+    "route": [
+      "fork",
+      "the",
+      "lost",
+      "island"
+    ],
+    "category": "Literature",
+    "group": "fiction",
+    "title": {
+      "en": "Fork - THE LOST ISLAND"
+    },
+    "availableLanguages": [
+      "English"
+    ],
+    "keywordIds": [
+      "term:f6b8b080e1be6d2c7dbd",
+      "term:c750328d81321862a3d1",
+      "term:c064fbca9d9de8dd9bb0",
+      "term:fc97e072d707e4e403e6",
+      "term:b879675a0b8242fd094c",
+      "term:6dfe7513a68928122809",
+      "term:6a1e63a11d8a4fefe872",
+      "term:68cbc4b56a0cb5dcab5f",
+      "term:efa4190e483d8024af94",
+      "term:f3c7d8a02fa14829faf1",
+      "term:f3ec17089a4de621e6f7",
+      "term:6fa77652dfdf881d5c37",
+      "term:202d27c133e1866de044",
+      "term:1b81ccea6c1b6baab3a0",
+      "term:7f8bd4e81e0a8101b9a0",
+      "term:1fc48dfa9499feeaa152",
+      "term:0127ea1e956be78c62bb",
+      "term:63145a8fb4f0d9324290",
+      "term:e2a0221d832862e4b7bc",
+      "term:b38d9d168c3aedf156f4"
+    ],
+    "keywords": {
+      "en": [
+        "civic records",
+        "erasure",
+        "memory",
+        "forgetting",
+        "institutional cover-up",
+        "forked identity",
+        "underground habitat",
+        "radio telescope",
+        "the Quiet Week",
+        "missing child",
+        "family secrets",
+        "hidden room",
+        "the eleven",
+        "witness testimony",
+        "water diversion",
+        "record reconciliation",
+        "sisters",
+        "grief",
+        "truth disclosure",
+        "connection"
+      ]
+    },
+    "editions": {
+      "en": {
+        "book": "en/book.html",
+        "fullContent": "en/full_content.html",
+        "shortContent": "en/comprehensive-summary.html",
+        "cover": "en/cover.svg",
+        "thumbnail": "en/cover.svg",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "coverUrl": {
+      "en": "en/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "en/cover.svg"
+    },
+    "shortDescriptionEditorial": {
+      "basis": "Editorial short description prepared from the accepted short-description output for this fork edition.",
+      "createdOn": "2026-12-10",
+      "sentences": 6,
+      "version": 1
+    },
+    "license": "CC0-1.0",
+    "shortDescription": {
+      "en": "The novel follows Vera Sohl, a correction clerk in the rain-soaked city of Calder, where a municipal office exists to keep the official record accurate and unremarkable. A father's complaint about a painted-over door and a child absent from every register sets her against the city's settled account of its own losses. Below the streets lies a sealed register of fork records from the 1998 Quiet Week, and the families whose lives were arranged around what those cards say. Moving between the surface city and the Island, a hidden village whose shelter is also a confinement, the book follows records that disagree with rooms and people the city has chosen to count as dead. What the sealed material was meant to hold, what a signature on a card can erase, and whether a truth should be opened now or later are the questions the book keeps in view. Its central tensions are those between a documented life and a lived one, and between the safety of silence and the cost of being publicly known."
+    },
+    "aboutBook": {
+      "en": [
+        "A novel of records, memory, and the people a city has written out of its own past.",
+        "Vera Sohl works at the Office of Small Corrections, the bureau that repairs small errors in the civic Ledger while Calder still lives with the memory of the Quiet Week. One morning a man arrives to report a daughter the Ledger insists never existed.",
+        "A child’s red boot and a hand-drawn island turn the interview into a case the Office would rather close. The city’s sealed manual gives the practice a name: a fork, a formal division of the civic record into separate true versions.",
+        "What is the 1998 fork called The Island, and who is kept inside it? Two hundred and fourteen people are recorded there as a sealed population rather than as dead, and the file that explains them is not in any public index. The question follows Vera out of the office and into the rain.",
+        "An engineer has kept a thirty-year-old recording of the emergency order that sealed the lower gates. Who gave the order that trapped the Choir’s workers, and on whose advice? A hidden population’s air is scheduled to be shut down within days, and the clock is no longer a figure of speech.",
+        "The investigation moves through a night entry into an abandoned reservoir to read the Sealed Register’s index cards, then through a tape, sealed commission testimony and archive files assembled into a case. Each source is small, ordinary and difficult to dismiss. The novel is less interested in the chase than in the accumulation of small proofs, each one a little harder for the Office to explain away.",
+        "Below the city lies an underground garden village under glass blocks, with a school and a bell cast from a radio dish. Vera seeks the residents’ consent before she signs anything, and the survivors use the emergency band to put the sealed record before the city.",
+        "This is a family search set inside an institutional mystery, for readers who like archives with consequences. The eleven holdouts have waited thirty years for someone from the Office to arrive, and the novel gives their patience the weight of plot rather than the hurry of a chase.",
+        "Readers of moral thrillers and civic drama will recognize the decisive act as a broadcast, with the whole city as its audience. Readers of literary reconciliation and family drama will find that the aftermath carries as much weight as the disclosure.",
+        "A child’s collapse exposes the habitat’s failing air. Can the Choir’s transmitter reach the city before the Board shuts it down? The dissidents demand that the records open now, while they are alive to see it, and a hearing will decide whether two hundred and fourteen people become citizens.",
+        "After the broadcast the city splits, with warrants issued and terminals defaced, and survivors speak their own names in a public hall. The official version and the lived version are finally in the same room. No single document settles the argument; the weight comes from many people saying the same thing at last.",
+        "What a record can be made to say, and what it costs to be read truthfully, is the question this novel leaves open."
+      ]
+    },
+    "currentEdition": "edition-1"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-e99ea3a343a444539f032e53556f68ed",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "label": {
+          "en": "Edition 1"
+        },
+        "changes": {
+          "en": "Initial English edition generated as an independent literary work forked from a distant thematic reference; the source was not reproduced. The publication is the full HTML reader plus a PDF exported from it. The cover is a locally generated SVG."
+        },
+        "covers": {
+          "en": "en/cover.svg"
+        },
+        "readers": {
+          "en": {
+            "fullContent": "en/full_content.html",
+            "shortContent": "en/comprehensive-summary.html"
+          }
+        },
+        "publishedAt": "2026-12-10",
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "en/book.html": "books/fork-the-lost-island/en/book.html",
+    "en/full_content.html": "books/fork-the-lost-island/en/full_content.html",
+    "en/comprehensive-summary.html": "books/fork-the-lost-island/en/comprehensive-summary.html",
+    "en/marketing-summary.html": "books/fork-the-lost-island/en/marketing-summary.html",
+    "en/short-description.html": "books/fork-the-lost-island/en/short-description.html",
+    "en/keywords.txt": "books/fork-the-lost-island/en/keywords.txt",
+    "en/cover.svg": "books/fork-the-lost-island/en/cover.svg",
+    "en/assets/book.css": "books/fork-the-lost-island/en/assets/book.css",
+    "en/book.pdf": "books/fork-the-lost-island/en/book.pdf"
+  },
+  "resourceChecksums": {
+    "books/fork-the-lost-island/en/book.html": "e94a191013456f880e96d99c4ce9695a504a38a436c3a9ea22fccb1d45cc8c6e",
+    "books/fork-the-lost-island/en/full_content.html": "c628ee5623605645c2650b9dc0450d5712b6f2b8dd30ee46172c6632665636e5",
+    "books/fork-the-lost-island/en/comprehensive-summary.html": "63da151b82d50e1d36fc6d41ae33047cdbc7801f76a2b67eb738571aeff2a8f8",
+    "books/fork-the-lost-island/en/marketing-summary.html": "76994eec8139d18d38cd68fcee5a11ed0ef7f7246acf9dbb878ded63bcc13a2c",
+    "books/fork-the-lost-island/en/short-description.html": "b391449508ba399137736df554017e6077b1fe59ebea7304d0506da6d6db1389",
+    "books/fork-the-lost-island/en/keywords.txt": "e0574c2999ef5faafe937c79959f04df1078ed0995d08d25d874ed212919a209",
+    "books/fork-the-lost-island/en/cover.svg": "85518ae6b942400409e70b900684023ab0f86f815b1c73cb09a22efc001822c4",
+    "books/fork-the-lost-island/en/assets/book.css": "50db5bcb0d4494498de789c37cf7cb5fa6721c823f1b704ce5c5e174b498b6c9",
+    "books/fork-the-lost-island/en/book.pdf": "8f78578caeef92a7567f136f796914153cacc80e8904ebbd8f672d6dd629640f"
+  },
+  "provenance": {
+    "sourceKind": "fork",
+    "sourceLanguage": "en",
+    "primaryLanguage": "en",
+    "contributionTitle": "Fork - THE LOST ISLAND",
+    "sourceHashes": [],
+    "fork": {
+      "bookId": "bk-ac87787566544b0b8e954e42da81b55f",
+      "edition": "edition-1",
+      "language": "en",
+      "title": "INSULA PIERDUTĂ",
+      "license": "CC0-1.0"
+    },
+    "modificationNote": "Complete reinvention of narrative, structure, characters, setting, conflict, and resolution; new title, cover and edition."
+  }
+}
