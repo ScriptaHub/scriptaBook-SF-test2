@@ -100,7 +100,8 @@
         "pdf": "ro/book.pdf"
       }
     },
-    "currentEdition": "edition-1"
+    "currentEdition": "edition-1",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

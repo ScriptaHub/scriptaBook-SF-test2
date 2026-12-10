@@ -1186,7 +1186,8 @@
         "consequences",
         "care"
       ]
-    }
+    },
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

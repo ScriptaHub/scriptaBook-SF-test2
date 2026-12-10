@@ -1190,7 +1190,8 @@
       ],
       "status": "reviewed-source-grounded"
     },
-    "keywordSourceHash": "b238f16f7a85c1dfbb3238a506a5166bed8cb33ab83909305d431a089faaa0b9"
+    "keywordSourceHash": "b238f16f7a85c1dfbb3238a506a5166bed8cb33ab83909305d431a089faaa0b9",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

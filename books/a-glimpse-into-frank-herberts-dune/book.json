@@ -1187,7 +1187,8 @@
       ],
       "status": "reviewed-source-grounded"
     },
-    "keywordSourceHash": "b9dd93e8064aae466ce5495e1710cdc982007526ff6ab65706d66ad8d31acd03"
+    "keywordSourceHash": "b9dd93e8064aae466ce5495e1710cdc982007526ff6ab65706d66ad8d31acd03",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

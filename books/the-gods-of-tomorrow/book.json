@@ -97,7 +97,8 @@
     "thumbnailUrl": {
       "en": "assets/cover.svg"
     },
-    "currentEdition": "edition-2"
+    "currentEdition": "edition-2",
+    "license": "CC0-1.0"
   },
   "history": {
     "schemaVersion": 1,

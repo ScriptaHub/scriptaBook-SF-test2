@@ -6,37 +6,37 @@
       "title": "A Balance of Iron and Salt",
       "id": "bk-bc50aebc325a41a6",
       "path": "books/a-balance-of-iron-and-salt/book.json",
-      "sha256": "fb3c857a9af9b0e43ba0cc1640ad189e82cf39d8991e2c86d3048607eeb2f04e"
+      "sha256": "08f1530318543fdfead1ab505d21d4dbb8a57f4a441526c45f6b9456081d68f9"
     },
     {
       "title": "A Drive into the World of the Hunger Games",
       "id": "bk-00322966cb714b73",
       "path": "books/a-drive-into-the-world-of-the-hunger-games/book.json",
-      "sha256": "1cca6efafa668c18b4f45761c200f7d6308981f61b134997c1f580dcd82e2492"
+      "sha256": "60aa0818fd3376fbb5f993cb4395ec02f3ca67645cf03fceb81b882641dfe8c6"
     },
     {
       "title": "A Glimpse into Frank Herbert’s Dune",
       "id": "bk-e3cf68155b524bf6",
       "path": "books/a-glimpse-into-frank-herberts-dune/book.json",
-      "sha256": "ea82afce12e41ebee7d4b87b30eb8726067ca93c442b0508178b093702324bf8"
+      "sha256": "06eb5c36ae9936dc8091fbb5dcecc8fa548f774ac45fd981b94f7cc46028fb86"
     },
     {
       "title": "A Humorous Take on Mary Shelley’s Frankenstein",
       "id": "bk-d6eaef63e21e4c47",
       "path": "books/a-humorous-take-on-mary-shelleys-frankenstein/book.json",
-      "sha256": "f9a6871d5428c40414e81bfe5ba72eae0c354d5433abb93308aacea5c4d5f6fb"
+      "sha256": "14362375d415349ae789a9e7ae8a6681ffbbeb40003ba1660931c0666abd6b20"
     },
     {
       "title": "ULTIMUL COD AL UNIVERSULUI",
       "id": "bk-91499a8e4e21425e91a05dfdf915d94f",
       "path": "books/ultimul-cod-al-universului/book.json",
-      "sha256": "bd4a0dd523a53b647966e7918b3b8522156baef49fb8f492ea90077d5fbf431b"
+      "sha256": "15606b50d28231140a8f1aaed1d3c287ef807946f80acf796d79fdd0afe90e72"
     },
     {
       "title": "THE GODS OF TOMORROW",
       "id": "bk-354bc035c443407183e2bcdf67b3ed4a",
       "path": "books/the-gods-of-tomorrow/book.json",
-      "sha256": "c92835ae3e95071e7a233af1c853c660263ba69ad664c87a00c0f1904fb3a437"
+      "sha256": "3869796587760bd1422ed67de284d034c2b5be0140b5f3287a0ff6b2cb987a32"
     }
   ]
 }
