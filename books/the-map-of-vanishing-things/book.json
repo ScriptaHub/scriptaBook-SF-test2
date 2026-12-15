@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-20b80bec38484c9fab14fda50a5c0b29",
+  "contentDirectory": "books/the-map-of-vanishing-things",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-20b80bec38484c9fab14fda50a5c0b29",
+    "title": {
+      "en": "THE MAP OF VANISHING THINGS"
+    },
+    "availableLanguages": [
+      "English"
+    ],
+    "shortDescription": {
+      "en": "A cartographer who specializes in damaged and forgotten maps finds an altered survey in a restricted map collection in Edinburgh, where a village has been taken off the coastline and out of the records around it. Behind the document lies a family silence kept by a father who repairs clocks, and a photograph of a beach lined with white houses that his daughter has never been able to place. The search follows an Atlantic coast road where navigation fails and strangers seem to recognize what she is looking for while insisting that the village does not exist. An ordinary fishing village that became a private research site, and an underground archive beneath a vanished lighthouse, hold the records of a neurological experiment and the families caught inside it. Recordings, diaries and drawings kept by children who wrote down their memories in order to keep existing turn the book toward the cost of carrying a life that is not one’s own. In a circular laboratory beneath the lighthouse, the story asks what can be rebuilt when an erased past begins to return, and whether memories of pain, shame, fear, love and loss can ever be forced into another person’s life."
+    },
+    "aboutBook": {
+      "en": [
+        "A cartographer finds a village erased from an old map, and a warning dated the day her mother vanished.",
+        "In a restricted map room in Edinburgh, Mara Ellison finds a stretch of Irish coastline that was not damaged by water or fire. It was scraped clean.",
+        "Beneath the blank paper a village name is still faintly legible, though the catalogue says Bellwether was never registered at all.",
+        "Under the cartographer's signature is a line warning her not to return home, dated 3 September 1989, the day her mother disappeared.",
+        "Mara has spent twelve years restoring damaged maps. She reads a map as an agreement between reality and memory, one that also shows what someone chose to leave out.",
+        "Her search runs from Glasgow to the Atlantic coast, through wet roads, a failing navigation system and a landscape that answers her with silence.",
+        "She carries three things from her mother: recipes, a silver compass, and a photograph in which neither woman looks at the camera. This is a literary mystery of family secrets and official erasure, paced like a slow coastal drive, for readers who prefer atmosphere to noise.",
+        "A petrol station owner says the village is not a real place, then sees the coordinates and tells her to stay away from the cliffs.",
+        "At an abandoned bus stop, a wooden sign still points the way, though part of its lettering has been freshly painted over.",
+        "The lighthouse, she is told, has not existed since 1989.",
+        "The Map of Vanishing Things follows what is removed, who remembers it, and what a daughter will drive toward. The village is missing. The road is not."
+      ]
+    },
+    "keywordIds": [
+      "term:c064fbca9d9de8dd9bb0",
+      "term:fc97e072d707e4e403e6",
+      "term:46438c10cb3fbb2677cd",
+      "term:56bbc5e3c49fe18d111f",
+      "term:c750328d81321862a3d1",
+      "term:689f6a627384c7dcb2dc",
+      "term:f3ec17089a4de621e6f7",
+      "term:f404421c3eaedf00cc77",
+      "term:d8907aac153c5ab75efc",
+      "term:09511fe4bf174ab235f1",
+      "term:d4d126bf485c40054c55",
+      "term:740718047b591b5b0488",
+      "term:bc8ffed056dfd4b71828",
+      "term:de848a69262a710063e8",
+      "term:b370de14e94142d4a108",
+      "term:ccd122df6669c868009e",
+      "term:63145a8fb4f0d9324290",
+      "term:e23e46ab5bbaa5ca04c5",
+      "term:40c079d137e820257717",
+      "term:7187f0675eb382793974"
+    ],
+    "keywords": {
+      "en": [
+        "memory",
+        "forgetting",
+        "cartography",
+        "Bellwether",
+        "erasure",
+        "identity",
+        "family secrets",
+        "missing mother",
+        "mother-daughter relationship",
+        "neurological experiment",
+        "memory transfer",
+        "collective memory",
+        "childhood trauma",
+        "archives",
+        "lighthouse",
+        "Irish coast",
+        "grief",
+        "disappearance",
+        "inheritance",
+        "return"
+      ]
+    },
+    "coverUrl": {
+      "en": "en/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "en/thumbnail.svg"
+    },
+    "editions": {
+      "en": {
+        "book": "en/book.html",
+        "fullContent": "en/full.html",
+        "shortContent": "en/summary.html",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "currentEdition": "edition-1",
+    "license": "CC0-1.0"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-20b80bec38484c9fab14fda50a5c0b29",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "publishedAt": "2026-12-15",
+        "readers": {
+          "en": {
+            "fullContent": "en/full.html",
+            "shortContent": "en/summary.html"
+          }
+        },
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "en/cover.svg"
+        },
+        "contributors": []
+      }
+    ]
+  },
+  "resources": {
+    "en/book.pdf": "books/the-map-of-vanishing-things/en/book.pdf",
+    "en/cover.svg": "books/the-map-of-vanishing-things/en/cover.svg",
+    "en/full.html": "books/the-map-of-vanishing-things/en/full.html",
+    "en/index.assets/fonts/font-05f2d7e42e07.ttf": "books/the-map-of-vanishing-things/en/index.assets/fonts/font-05f2d7e42e07.ttf",
+    "en/index.assets/fonts/font-8aa2c9e1db64.ttf": "books/the-map-of-vanishing-things/en/index.assets/fonts/font-8aa2c9e1db64.ttf",
+    "en/index.assets/fonts/font-9ccf35c9d179.ttf": "books/the-map-of-vanishing-things/en/index.assets/fonts/font-9ccf35c9d179.ttf",
+    "en/index.assets/fonts/font-fe92baa1d5f9.ttf": "books/the-map-of-vanishing-things/en/index.assets/fonts/font-fe92baa1d5f9.ttf",
+    "en/keywords.txt": "books/the-map-of-vanishing-things/en/keywords.txt",
+    "en/marketing-summary.html": "books/the-map-of-vanishing-things/en/marketing-summary.html",
+    "en/short-description.html": "books/the-map-of-vanishing-things/en/short-description.html",
+    "en/summary.html": "books/the-map-of-vanishing-things/en/summary.html",
+    "en/thumbnail.svg": "books/the-map-of-vanishing-things/en/thumbnail.svg",
+    "en/validatebook-layout.css": "books/the-map-of-vanishing-things/en/validatebook-layout.css"
+  },
+  "resourceChecksums": {
+    "books/the-map-of-vanishing-things/en/book.pdf": "24ab3904d7d20dfcf44f61e344e73e0a7040850bf50bdd58666a7970b9cde7c9",
+    "books/the-map-of-vanishing-things/en/cover.svg": "7e3088aa752491697df1762e71aaf57537c4c46b21abd99b2061c50f71a21f63",
+    "books/the-map-of-vanishing-things/en/full.html": "45e345f5d38ba562543688ef1131de696c5805f24665cc6a356102ab01466c4a",
+    "books/the-map-of-vanishing-things/en/index.assets/fonts/font-05f2d7e42e07.ttf": "05f2d7e42e07f381943110be41a5a8d943a272cc996518fefa08f922ef05201e",
+    "books/the-map-of-vanishing-things/en/index.assets/fonts/font-8aa2c9e1db64.ttf": "8aa2c9e1db64d5249c17e2e0f9bbde28ab9e647a374d4a1224c598550062bfcd",
+    "books/the-map-of-vanishing-things/en/index.assets/fonts/font-9ccf35c9d179.ttf": "9ccf35c9d179f66c12ff24f985f79c5dd733f31d32e32f1635361eb25cf7d2cc",
+    "books/the-map-of-vanishing-things/en/index.assets/fonts/font-fe92baa1d5f9.ttf": "fe92baa1d5f993b89107b7e6e3015e80998510e0ff1929a8394970b7ff8a4173",
+    "books/the-map-of-vanishing-things/en/keywords.txt": "7e6a16ee39172de7574d806f3bf07aae1e010cd10410f0e8384246e74a8bc27d",
+    "books/the-map-of-vanishing-things/en/marketing-summary.html": "e8fab688885fe895afda52a6bab02a12765514aea44eb8cef43418f323cb5c07",
+    "books/the-map-of-vanishing-things/en/short-description.html": "b6a9f682a60eb9d29ddcf2373fe9945eb100fb1c7d8a948e80167b2bd548f7ba",
+    "books/the-map-of-vanishing-things/en/summary.html": "cc4d86866b4ee8a9856e8f779af3f9592a3f0f7fcbb95d8eca3acd98a7a8c5ce",
+    "books/the-map-of-vanishing-things/en/thumbnail.svg": "2e96a4da83f73c682b22fc780536bb43497d4c74c0cf491106073ef0c47be181",
+    "books/the-map-of-vanishing-things/en/validatebook-layout.css": "4299cf18d705c89b6e32635119b8f5582ee500aaa737e0c46bd745467fcb1814"
+  },
+  "provenance": {
+    "sourceManuscript": "manuscript.pdf",
+    "sourceLanguage": "en",
+    "primaryLanguage": "en",
+    "contributionTitle": "ScriptaHub_  date de testare  (8).docx",
+    "originalSha256": {
+      "manuscript.docx": "11f34284610c7003e7e845a9729b5e50c7aa0936820209bf046829dea8c274d4",
+      "manuscript.pdf": "24ab3904d7d20dfcf44f61e344e73e0a7040850bf50bdd58666a7970b9cde7c9"
+    }
+  }
+}

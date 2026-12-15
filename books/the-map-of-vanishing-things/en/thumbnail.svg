@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 1200 1800" role="img" aria-labelledby="thumb-title thumb-desc">
+  <title id="thumb-title">THE MAP OF VANISHING THINGS</title>
+  <desc id="thumb-desc">Thumbnail of the cover: a dark sea chart of an Irish coastline with one village cut away, a lighthouse beam crossing the empty patch, and the book title below.</desc>
+  <rect width="1200" height="1800" fill="#08161d"/>
+  <path d="M0 0H1200V1150H0Z" fill="#0b1f28"/>
+  <path d="M0 120C90 140 150 210 210 260C270 310 330 300 380 350C430 400 400 470 450 520C500 570 560 560 610 610C660 660 640 730 690 780C740 830 820 830 870 880C920 930 900 1000 950 1050L1200 1050V0H0Z" fill="#102b35"/>
+  <path d="M0 120C90 140 150 210 210 260C270 310 330 300 380 350C430 400 400 470 450 520C500 570 560 560 610 610C660 660 640 730 690 780C740 830 820 830 870 880C920 930 900 1000 950 1050" fill="none" stroke="#cdbfa4" stroke-width="5"/>
+  <g transform="rotate(-3 620 640)">
+    <path d="M440 520L812 512L820 764L452 772L436 640Z" fill="#e7ddc6" stroke="#b9ab8e" stroke-width="3"/>
+    <text x="628" y="650" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="9" fill="#b8ab8f">BELLWETHER</text>
+  </g>
+  <g opacity="0.18">
+    <path d="M944 472L96 548L96 578L944 492Z" fill="#f6ecc9"/>
+    <path d="M956 476L1010 690L1030 686L956 494Z" fill="#f6ecc9"/>
+  </g>
+  <g>
+    <path d="M924 742L976 742L962 470L938 470Z" fill="#efe6d2"/>
+    <rect x="932" y="436" width="36" height="34" fill="#d8c9a6"/>
+    <path d="M926 436L974 436L950 410Z" fill="#e7ddc6"/>
+    <rect x="944" y="470" width="12" height="30" fill="#f6ecc9"/>
+    <path d="M904 742L996 742L1000 756L900 756Z" fill="#e7ddc6"/>
+  </g>
+  <g fill="#f3ead7" font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <text x="600" y="1338" font-size="152" letter-spacing="10">THE MAP</text>
+    <text x="600" y="1470" font-size="110" letter-spacing="7">OF VANISHING</text>
+    <text x="600" y="1620" font-size="164" letter-spacing="8">THINGS</text>
+  </g>
+  <text x="600" y="1690" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" letter-spacing="6" fill="#9db2ba">A VILLAGE ERASED FROM THE MAP</text>
+</svg>

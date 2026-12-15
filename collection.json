@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 8,
+  "bookCount": 9,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -49,6 +49,12 @@
       "id": "bk-6c1af14889cb4945861cfcc4b4d44f7b",
       "path": "books/test-1-adi/book.json",
       "sha256": "bbdb6a32d0b2ad303e150b796f9e4b11b727d84c37ae4c4c6284e488a12cee43"
+    },
+    {
+      "title": "THE MAP OF VANISHING THINGS",
+      "id": "bk-20b80bec38484c9fab14fda50a5c0b29",
+      "path": "books/the-map-of-vanishing-things/book.json",
+      "sha256": "d23e0b93f9510e2f93edebd991672f56620c91de098e6cd26913e5d178b7b5b3"
     }
   ]
 }
