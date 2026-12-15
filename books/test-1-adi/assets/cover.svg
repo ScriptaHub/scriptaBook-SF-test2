@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1800" width="1200" height="1800" role="img" aria-labelledby="cover-title">
+  <title id="cover-title">test 1 adi</title>
+  <desc>A night skyline of towers that appear twice, once solid and once as a faint offset echo, enclosed by concentric rings that widen like a recorded signal over a dark archive field.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04060b"/>
+      <stop offset="0.5" stop-color="#0a1520"/>
+      <stop offset="1" stop-color="#05080d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8fe6f2" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#2d7f96" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#04060b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="city" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#152633"/>
+      <stop offset="1" stop-color="#070d14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1800" fill="url(#sky)"/>
+  <circle cx="600" cy="720" r="580" fill="url(#glow)"/>
+  <g fill="none" stroke="#5cb6cc">
+    <circle cx="600" cy="720" r="470" stroke-opacity="0.10"/>
+    <circle cx="600" cy="720" r="380" stroke-opacity="0.14"/>
+    <circle cx="600" cy="720" r="300" stroke-opacity="0.18"/>
+    <circle cx="600" cy="720" r="220" stroke-opacity="0.22"/>
+    <circle cx="600" cy="720" r="150" stroke-opacity="0.28"/>
+    <circle cx="600" cy="720" r="86" stroke-opacity="0.36"/>
+  </g>
+  <circle cx="600" cy="720" r="34" fill="#8fe6f2" fill-opacity="0.20"/>
+  <circle cx="600" cy="720" r="14" fill="#d8f6fb" fill-opacity="0.65"/>
+  <g stroke="#9fe4f0" stroke-opacity="0.35" stroke-width="2">
+    <line x1="76" y1="720" x2="228" y2="720"/>
+    <line x1="972" y1="720" x2="1124" y2="720"/>
+  </g>
+  <g fill="#0c1721" fill-opacity="0.55">
+    <rect x="66" y="1128" width="84" height="292"/>
+    <rect x="158" y="1052" width="66" height="368"/>
+    <rect x="232" y="1188" width="96" height="232"/>
+    <rect x="336" y="996" width="72" height="424"/>
+    <rect x="416" y="1096" width="88" height="324"/>
+    <rect x="512" y="1152" width="62" height="268"/>
+    <rect x="582" y="1040" width="96" height="380"/>
+    <rect x="686" y="1120" width="70" height="300"/>
+    <rect x="764" y="1014" width="82" height="406"/>
+    <rect x="854" y="1160" width="94" height="260"/>
+    <rect x="956" y="1074" width="68" height="346"/>
+    <rect x="1032" y="1200" width="92" height="220"/>
+  </g>
+  <g fill="url(#city)">
+    <rect x="54" y="1150" width="84" height="286"/>
+    <rect x="146" y="1074" width="66" height="362"/>
+    <rect x="220" y="1210" width="96" height="226"/>
+    <rect x="324" y="1018" width="72" height="418"/>
+    <rect x="404" y="1118" width="88" height="318"/>
+    <rect x="500" y="1174" width="62" height="262"/>
+    <rect x="570" y="1062" width="96" height="374"/>
+    <rect x="674" y="1142" width="70" height="294"/>
+    <rect x="752" y="1036" width="82" height="400"/>
+    <rect x="842" y="1182" width="94" height="254"/>
+    <rect x="944" y="1096" width="68" height="340"/>
+    <rect x="1020" y="1222" width="92" height="214"/>
+  </g>
+  <g fill="#8fe6f2" fill-opacity="0.16">
+    <rect x="340" y="1064" width="8" height="8"/>
+    <rect x="364" y="1108" width="8" height="8"/>
+    <rect x="588" y="1112" width="8" height="8"/>
+    <rect x="612" y="1176" width="8" height="8"/>
+    <rect x="772" y="1086" width="8" height="8"/>
+    <rect x="796" y="1150" width="8" height="8"/>
+    <rect x="960" y="1146" width="8" height="8"/>
+  </g>
+  <line x1="0" y1="1436" x2="1200" y2="1436" stroke="#2c5c6b" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="600" y="1560" text-anchor="middle" fill="#efe8da" font-family="Georgia, 'Times New Roman', serif" font-size="148" letter-spacing="4">test 1 adi</text>
+  <line x1="380" y1="1626" x2="820" y2="1626" stroke="#5cb6cc" stroke-opacity="0.55" stroke-width="2"/>
+  <g fill="#8fe6f2" fill-opacity="0.45">
+    <rect x="96" y="1704" width="212" height="3"/>
+    <rect x="96" y="1718" width="140" height="3"/>
+    <rect x="892" y="1704" width="212" height="3"/>
+    <rect x="964" y="1718" width="140" height="3"/>
+  </g>
+</svg>

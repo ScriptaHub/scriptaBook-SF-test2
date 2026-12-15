@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 7,
+  "bookCount": 8,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -43,6 +43,12 @@
       "id": "bk-e99ea3a343a444539f032e53556f68ed",
       "path": "books/fork-the-lost-island/book.json",
       "sha256": "9e098ad0e31e2ef390005be1049ef9a7e7209c70e3abcf5fe30602588f7c9456"
+    },
+    {
+      "title": "test 1 adi",
+      "id": "bk-6c1af14889cb4945861cfcc4b4d44f7b",
+      "path": "books/test-1-adi/book.json",
+      "sha256": "9b7ce117be34084d7d0a69d7f060e2e175fd8845635345eb0eb2e18b64e8d53e"
     }
   ]
 }

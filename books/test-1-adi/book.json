@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-6c1af14889cb4945861cfcc4b4d44f7b",
+  "contentDirectory": "books/test-1-adi",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-6c1af14889cb4945861cfcc4b4d44f7b",
+    "title": {
+      "en": "test 1 adi"
+    },
+    "category": "Fiction",
+    "genre": "Science fiction",
+    "sourceAliases": [
+      "test 1 adi"
+    ],
+    "availableLanguages": [
+      "English"
+    ],
+    "shortDescriptionEditorial": {
+      "basis": "Accepted English short description prepared from the uploaded manuscript.",
+      "createdOn": "2026-12-15",
+      "sentences": 6,
+      "version": 1
+    },
+    "keywordIds": [
+      "term:2783d3c7ef17be57881b",
+      "term:096945f0f48597212aee",
+      "term:803b3eb2b6af02715195",
+      "term:c4a7a7f7e5d4ffb985f7",
+      "term:01c74fb4c0d52c198506",
+      "term:f67c076c2ed8e5227954",
+      "term:17f3370c8e2490ff9992",
+      "term:38d66afa36e20d65e141",
+      "term:c5b8d9ddfad83216b480",
+      "term:ea6e0eafa1b70bb9cbf3",
+      "term:07f58bad1f9b403f8e1a",
+      "term:dbb6b8db80224300c0ad",
+      "term:a3916d0b15a9a7a59ddf",
+      "term:7101bea25b10104a02bc",
+      "term:564ca9621a100e1dc7ad",
+      "term:89f949370755024a6cab",
+      "term:9eeeb61dfdb0c42c9593",
+      "term:0ed4d512d7b43197ae2d",
+      "term:202081d8ffa18fd89577",
+      "term:bf1e2e0bdf599bd869be"
+    ],
+    "keywords": {
+      "en": [
+        "memory archive",
+        "reconstructed consciousness",
+        "artificial intelligence",
+        "shared memory event",
+        "alternate timeline",
+        "memory erasure",
+        "mother and son",
+        "grief and loss",
+        "human consciousness",
+        "identity and selfhood",
+        "suffering and humanity",
+        "memory manipulation",
+        "neurological anomaly",
+        "future civilization",
+        "simulation versus reality",
+        "institutional secrecy",
+        "time paradox",
+        "child experimentation",
+        "Project Zero",
+        "ruined city"
+      ]
+    },
+    "editions": {
+      "en": {
+        "book": "en/book.html",
+        "fullContent": "en/full.html",
+        "shortContent": "en/summary.html",
+        "pdf": "en/book.pdf"
+      }
+    },
+    "shortDescription": {
+      "en": "In 2089 a memory shared by billions records a city that never existed, and the neurologist Evelyn Carter is the one person excluded from it while the International Memory Authority calls the event a neurological anomaly. A forensic reconstruction of that shared memory brings her to Marcus Reed, an exhausted colleague who withholds what the institute already knows. A recording from her own future reframes the institute's archive as dangerous and warns her against the people and institution she depends on, and a missing interval of time leaves only her recordings, her apartment and her own body as evidence. An abandoned research level that still preserves the names of the experiment's participants opens onto the archive itself, a populated world built from human memories whose inhabitants disagree about what makes them real. The search moves to the archive's original server beneath the Arctic ice, where Daniel is awake within the archive and a voice speaking through it sounds like Evelyn. The last confrontation weighs whether preserving someone is the same as keeping them alive, and the aftermath leaves Marcus Reed studying the boundary between memory and consciousness."
+    },
+    "aboutBook": {
+      "en": [
+        "A shared memory, a missing child, and one neurologist's attempt to learn what she has forgotten.",
+        "On a single morning in 2089, billions of people remember the same burning city. Evelyn Carter, a neurologist, remembers something else: a stranger speaking directly to her. She has no share in the vision, only a private message she cannot explain. A photograph dated years in the future suggests the event was aimed at her alone.",
+        "Who is the boy standing on the empty highway? What does his warning mean? Why does Evelyn recognize a symbol above a building's entrance from a childhood dream, and what does a hidden message inside a photograph ask of her? Why does an archive that powerful institutions insist must never be activated keep appearing in her notes?",
+        "The novel follows missing minutes, a monitored colleague, and a trail of evidence that never stays still. Each clue is concrete, each explanation incomplete. Every answer opens a more personal question, and the cost of asking rises.",
+        "This is a book for readers who like their science fiction argued rather than announced: a mother-son story about consciousness and grief, wrapped in institutional secrecy and slow-burning suspense. It rewards attention to detail and offers no easy consolation.",
+        "By the final pages the central questions have changed shape. A phone call to a number that should not answer suggests the story is not finished with Evelyn, or with the reader.",
+        "What remains is the oldest question in the book: how much of who we are survives what we choose to forget."
+      ]
+    },
+    "currentEdition": "edition-1",
+    "license": "CC0-1.0",
+    "coverUrl": {
+      "en": "assets/cover.svg"
+    },
+    "thumbnailUrl": {
+      "en": "assets/cover.svg"
+    }
+  },
+  "resources": {
+    "en/full.html": "books/test-1-adi/en/full.html",
+    "en/validatebook-layout.css": "books/test-1-adi/en/validatebook-layout.css",
+    "en/index.assets/fonts/font-07711b45dfe9.ttf": "books/test-1-adi/en/index.assets/fonts/font-07711b45dfe9.ttf",
+    "en/index.assets/fonts/font-7425a8dbf295.ttf": "books/test-1-adi/en/index.assets/fonts/font-7425a8dbf295.ttf",
+    "en/index.assets/fonts/font-9a68f1666eb5.ttf": "books/test-1-adi/en/index.assets/fonts/font-9a68f1666eb5.ttf",
+    "en/index.assets/fonts/font-b26a53dd669d.ttf": "books/test-1-adi/en/index.assets/fonts/font-b26a53dd669d.ttf",
+    "en/index.assets/fonts/font-e27061295d37.ttf": "books/test-1-adi/en/index.assets/fonts/font-e27061295d37.ttf",
+    "en/summary.html": "books/test-1-adi/en/summary.html",
+    "en/short-description.html": "books/test-1-adi/en/short-description.html",
+    "en/marketing-summary.html": "books/test-1-adi/en/marketing-summary.html",
+    "en/keywords.txt": "books/test-1-adi/en/keywords.txt",
+    "en/book.pdf": "books/test-1-adi/en/book.pdf",
+    "assets/cover.svg": "books/test-1-adi/assets/cover.svg"
+  },
+  "resourceChecksums": {
+    "books/test-1-adi/en/full.html": "e7d6ff4e34e977283ef70996cb50959b864d76321eda4f1ef7d9ff93c58070b7",
+    "books/test-1-adi/en/validatebook-layout.css": "daecb038f0c9696847283c475730b91f501e54bbf3216377d2d1b3d53d4493d5",
+    "books/test-1-adi/en/index.assets/fonts/font-07711b45dfe9.ttf": "d7f0f4e4ad2bfc023e0fe09a96927d6b3a35eb370676f7657b2fd0948e48b372",
+    "books/test-1-adi/en/index.assets/fonts/font-7425a8dbf295.ttf": "ab4cdbf9a3f9691dd1c9011655b133928d29748b94f617a0a33efa92c1225f02",
+    "books/test-1-adi/en/index.assets/fonts/font-9a68f1666eb5.ttf": "7cec2cfdbe3c9e2161d50e172a5687be4b6985cb4cc71213a4048b12dc836cdb",
+    "books/test-1-adi/en/index.assets/fonts/font-b26a53dd669d.ttf": "73369d070cac5590816a09a4e842b909a28da1c89491d30c6327c7e9b85cd091",
+    "books/test-1-adi/en/index.assets/fonts/font-e27061295d37.ttf": "4f941c60bda410c8ff5fe26a8fccef526147e4e895fda2ccc6eef22959dc6a7d",
+    "books/test-1-adi/en/summary.html": "40e62aa7fe1c241365577dca79a65e37495bb1fc614b49c03848a202191e232c",
+    "books/test-1-adi/en/short-description.html": "4283f773cb4b8424ba8cd981dad4ca6bd960da6a5a5807ef20cb923d331e5961",
+    "books/test-1-adi/en/marketing-summary.html": "8aeaf6f4b80ac9ed4d38760d1fc437f82036afaa7eca9dea4f448f835f4bea74",
+    "books/test-1-adi/en/keywords.txt": "1a1c456e6633019aa9f02fe4cf15c049098672b2c025f89a71a237cabbcca65b",
+    "books/test-1-adi/en/book.pdf": "b64963515950bdfc08325dbf70383c548fa563c52c16c6ce34b7b72826c4baed",
+    "books/test-1-adi/assets/cover.svg": "25cb5a8523700591e674a087a9dcdfd699334e84c4d8512673ab03c666b9bc30"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-6c1af14889cb4945861cfcc4b4d44f7b",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "publishedAt": "2026-12-15",
+        "readers": {
+          "en": {
+            "fullContent": "en/full.html",
+            "shortContent": "en/summary.html"
+          }
+        },
+        "pdf": {
+          "en": "en/book.pdf"
+        },
+        "covers": {
+          "en": "assets/cover.svg"
+        },
+        "contributors": []
+      }
+    ]
+  }
+}
