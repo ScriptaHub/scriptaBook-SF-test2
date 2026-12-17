@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "bookCount": 9,
+  "bookCount": 10,
   "books": [
     {
       "title": "A Balance of Iron and Salt",
@@ -55,6 +55,12 @@
       "id": "bk-20b80bec38484c9fab14fda50a5c0b29",
       "path": "books/the-map-of-vanishing-things/book.json",
       "sha256": "d23e0b93f9510e2f93edebd991672f56620c91de098e6cd26913e5d178b7b5b3"
+    },
+    {
+      "title": "ULTIMA SCRISOARE DIN PLOAIE",
+      "id": "bk-12f64c4b5e6c497e8439c75c86b0f2e6",
+      "path": "books/ultima-scrisoare-din-ploaie/book.json",
+      "sha256": "e6a1958d053bcd630d39d13a72cfe3a495429b54faaf168e4cb9d488c5576c13"
     }
   ]
 }

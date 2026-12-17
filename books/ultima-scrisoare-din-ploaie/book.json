@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 2,
+  "id": "bk-12f64c4b5e6c497e8439c75c86b0f2e6",
+  "contentDirectory": "books/ultima-scrisoare-din-ploaie",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bk-12f64c4b5e6c497e8439c75c86b0f2e6",
+    "title": {
+      "ro": "ULTIMA SCRISOARE DIN PLOAIE"
+    },
+    "availableLanguages": [
+      "Română"
+    ],
+    "shortDescription": {
+      "ro": "Romanul urmărește întoarcerea Anei, arhitectă de treizeci și doi de ani stabilită în București, în satul copilăriei și în casa bunicii, rămasă încuiată de doisprezece ani. Cheia primită anonim prin poștă, lumina care se aprinde în fiecare seară la etaj și plicul cu numele ei, scris de o mână care pare chiar a ei, contrazic imaginea unei case pur și simplu abandonate. În camera de la capătul holului, altădată încuiată, Ana descoperă un birou, zeci de fotografii de familie și scrisori legate cu panglică roșie, între care o imagine din copilăria ei în care apare alături de o fetiță pe care nu o recunoaște. Pe măsură ce lectura înaintează, întrebarea ce s-a întâmplat într-o vară din copilăria ei și cine îi cere socoteală pentru ea devine firul care organizează întreaga carte. În satul cu străzi aproape neschimbate, căutarea se lovește de o tăcere colectivă în jurul unui nume pe care nimeni nu vrea să îl rostească, iar tensiunea dintre amintire și uitare rămâne motorul poveștii."
+    },
+    "aboutBook": {
+      "ro": [
+        "O casă încuiată de doisprezece ani, o cheie primită prin poștă și o vară pe care Ana nu reușește să și-o amintească.",
+        "Ana are treizeci și doi de ani, lucrează ca arhitect la București și nu a mai trecut prin satul copilăriei de când a murit bunica. Cheia casei bunicii sosește prin poștă, fără niciun mesaj. Casa stă încuiată, cu grădina înghițită de buruieni. Doar în fiecare seară, la ora nouă, cineva aprinde lumina de la etaj.",
+        "Pe masa din sufragerie o așteaptă un plic cu numele ei, scris de o mână care pare chiar a ei. Un bilet fără semnătură o întreabă despre o vară pe care nu și-o amintește. Cum poate cineva să îi cunoască trecutul mai bine decât îl cunoaște ea?",
+        "Camera de la capătul holului, încuiată ani întregi, este acum întredeschisă: un birou și zeci de fotografii pe pereți. Într-una dintre ele, Ana apare la zece ani alături de o fetiță blondă pe care nu reușește să și-o amintească. În sertarul biroului, scrisori legate cu panglică roșie.",
+        "Dacă apreciezi atmosfera discretă, secretele de familie și poveștile în care tensiunea se naște din tăcere, acest text scurt îți va reține atenția. Satul refuză să răspundă la întrebarea despre numele din fotografie, iar fiecare vecin pare să știe mai mult decât spune.",
+        "La întoarcere, pe parbrizul mașinii apare un nou plic. Scrisoarea nu lămurește nimic: cere încredere și pomenește un nume pe care satul îl evită. Ana a crezut că a venit să închidă o casă, dar se pare că a venit să redeschidă o poveste.",
+        "Un singur lucru rămâne limpede: povestea nu s-a încheiat."
+      ]
+    },
+    "keywordIds": [
+      "term:aa6120250cddf20e93ed",
+      "term:b1b83a0092b5fe623931",
+      "term:bf51644667186985b186",
+      "term:d48c6c588f9a21165dd2",
+      "term:339efeab70b4cc6e2755",
+      "term:eb130c233966e10127ba",
+      "term:b22cdf89dcfbf6c863fd",
+      "term:ba30f455ba51ca432b71",
+      "term:b05c82c8410bd4019956",
+      "term:dea210f058b407db5c1b",
+      "term:75c3c0c838d440bc8386",
+      "term:1974e3b7d3dc28788d99",
+      "term:a8bf37545a47631c6e30",
+      "term:ac0ce4d1723fedb6deaf",
+      "term:8cf1517a83730a43a4b6",
+      "term:cf501a6849bc59a702e1",
+      "term:6c9298b8d960d7414e08",
+      "term:608ff2b8418b922f0182",
+      "term:f3859c52059a276dab90",
+      "term:8e8e29496b8921b93a5e"
+    ],
+    "keywords": {
+      "ro": [
+        "amintiri",
+        "scrisoare",
+        "casa bunicii",
+        "Mara",
+        "sat",
+        "uitare",
+        "secret de familie",
+        "fotografie",
+        "întoarcere în satul natal",
+        "Ana",
+        "cameră încuiată",
+        "dispariție",
+        "plic",
+        "fetiță blondă",
+        "suspans",
+        "tăcere",
+        "vină",
+        "căutarea adevărului",
+        "cheie",
+        "lumină aprinsă"
+      ]
+    },
+    "coverUrl": {
+      "ro": "ro/cover.svg"
+    },
+    "thumbnailUrl": {
+      "ro": "ro/thumbnail.svg"
+    },
+    "editions": {
+      "ro": {
+        "book": "ro/book.html",
+        "cover": "ro/cover.svg",
+        "thumbnail": "ro/thumbnail.svg",
+        "fullContent": "ro/full.html",
+        "shortContent": "ro/summary.html",
+        "pdf": "ro/book.pdf"
+      }
+    },
+    "currentEdition": "edition-1",
+    "license": "CC0-1.0"
+  },
+  "history": {
+    "schemaVersion": 1,
+    "bookId": "bk-12f64c4b5e6c497e8439c75c86b0f2e6",
+    "currentEdition": "edition-1",
+    "editions": [
+      {
+        "id": "edition-1",
+        "number": 1,
+        "readers": {
+          "ro": {
+            "fullContent": "ro/full.html",
+            "shortContent": "ro/summary.html"
+          }
+        },
+        "pdf": {
+          "ro": "ro/book.pdf"
+        },
+        "covers": {
+          "ro": "ro/cover.svg"
+        },
+        "contributors": [],
+        "publishedAt": "2026-12-17"
+      }
+    ]
+  },
+  "provenance": {
+    "sourceManuscript": "manuscript.pdf",
+    "sourceLanguage": "ro",
+    "primaryLanguage": "ro",
+    "contributionTitle": "ScriptaHub_  date de testare  (10).docx",
+    "originalSha256": {
+      "manuscript.docx": "4da0f2a359ee476959591937db3f58c3eb68a6147ea6aa5e49eabccc6e7f7d68",
+      "manuscript.pdf": "dbbcd1cacc39762c373f6b6b687e542b596f9209a08d7ab0d1da1d33503312df"
+    }
+  },
+  "resources": {
+    "ro/full.html": "books/ultima-scrisoare-din-ploaie/ro/full.html",
+    "ro/validatebook-layout.css": "books/ultima-scrisoare-din-ploaie/ro/validatebook-layout.css",
+    "ro/index.assets/fonts/font-135f9907f779.ttf": "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-135f9907f779.ttf",
+    "ro/index.assets/fonts/font-6f729e254e8a.ttf": "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-6f729e254e8a.ttf",
+    "ro/index.assets/fonts/font-ed8afb300359.ttf": "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-ed8afb300359.ttf",
+    "ro/index.assets/fonts/font-f6b8000ddfbf.ttf": "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-f6b8000ddfbf.ttf",
+    "ro/summary.html": "books/ultima-scrisoare-din-ploaie/ro/summary.html",
+    "ro/marketing-summary.html": "books/ultima-scrisoare-din-ploaie/ro/marketing-summary.html",
+    "ro/short-description.html": "books/ultima-scrisoare-din-ploaie/ro/short-description.html",
+    "ro/keywords.txt": "books/ultima-scrisoare-din-ploaie/ro/keywords.txt",
+    "ro/book.pdf": "books/ultima-scrisoare-din-ploaie/ro/book.pdf",
+    "ro/cover.svg": "books/ultima-scrisoare-din-ploaie/ro/cover.svg",
+    "ro/thumbnail.svg": "books/ultima-scrisoare-din-ploaie/ro/thumbnail.svg"
+  },
+  "resourceChecksums": {
+    "books/ultima-scrisoare-din-ploaie/ro/full.html": "05de95203e37fb64c77e3d895ac806fa2c2eb4eedf91c98df29484de8b45d516",
+    "books/ultima-scrisoare-din-ploaie/ro/validatebook-layout.css": "97efd50eb29bd146f5444b61f40893bdb0280c5bf4cab6cb0be4abca69d50fba",
+    "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-135f9907f779.ttf": "135f9907f779e94a51faf0962b25b0b659aad9907b9f045eed4f611ea706098f",
+    "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-6f729e254e8a.ttf": "6f729e254e8a9678c5e8c4f780e3d2f2998615a675031e2b211d049701425a8f",
+    "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-ed8afb300359.ttf": "ed8afb3003596643bb3625f2993211611a9f0bf23dab5e11f31c13f4b2756a18",
+    "books/ultima-scrisoare-din-ploaie/ro/index.assets/fonts/font-f6b8000ddfbf.ttf": "f6b8000ddfbf4cc069b937068ac161ead1075e962d97880f6db9f913d3e1f2f1",
+    "books/ultima-scrisoare-din-ploaie/ro/summary.html": "8edb0ef92608c76af92eba072fa4d41dfc5e042c26e03005c8421cb710fd236b",
+    "books/ultima-scrisoare-din-ploaie/ro/marketing-summary.html": "ef3c48bd11cfbe72f50013910d23a85392792f53d51a1abc6ff79d15b2f61cdb",
+    "books/ultima-scrisoare-din-ploaie/ro/short-description.html": "d5cbf9f15c843dd86f25f4c80d90db229b6bfecd38268a9ba00df8d6b7e23c07",
+    "books/ultima-scrisoare-din-ploaie/ro/keywords.txt": "c8f25e609ac2c9d15ba1942689bef9bf14e58a0a3fc2096fe2b12f23b2c984ea",
+    "books/ultima-scrisoare-din-ploaie/ro/book.pdf": "dbbcd1cacc39762c373f6b6b687e542b596f9209a08d7ab0d1da1d33503312df",
+    "books/ultima-scrisoare-din-ploaie/ro/cover.svg": "5a7c3eb14fed6cf0f476865e5d33160f58fb024472ea133b8e9d821a583679f9",
+    "books/ultima-scrisoare-din-ploaie/ro/thumbnail.svg": "5a7c3eb14fed6cf0f476865e5d33160f58fb024472ea133b8e9d821a583679f9"
+  }
+}
